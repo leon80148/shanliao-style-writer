@@ -1,0 +1,17 @@
+{
+  "name": "shanliao-style-writer",
+  "owner": {
+    "name": "leon"
+  },
+  "plugins": [
+    {
+      "name": "shanliao-style-writer",
+      "source": "./shanliao-style-writer",
+      "description": "黃山料療傷／金句文體寫作技能（codex 風格鑑定 97–98 分）。",
+      "version": "1.0.0",
+      "author": {
+        "name": "leon"
+      }
+    }
+  ]
+}
